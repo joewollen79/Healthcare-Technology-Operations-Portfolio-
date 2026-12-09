@@ -73,7 +73,7 @@ For significant changes, and whenever supported by the equipment:
 - [ ] Record version dependencies, vendor advisories and release notes for planned updates.
 - [ ] Make a **go/no-go** decision based on impact, protection and recovery readiness.
 
-**Do not store** raw configuration backups containing credentials, keys, certificates or sensitive addresses in a public repository.
+**Do not store** raw configuration backups containing credentials, keys, certificates or sensitive addresses in any GitHub repository, public or private.
 
 ## 6. Fault isolation — least disruptive first
 
