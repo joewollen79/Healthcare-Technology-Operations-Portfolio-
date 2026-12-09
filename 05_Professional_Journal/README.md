@@ -1,6 +1,6 @@
 # Professional Journal
 
-Original dated reflections, retained without editing.
+Dated reflections, preserved in substance and selectively sanitized to protect household and operational privacy.
 
 - [April 23, 2026](2026-04-23_first_IT_journal_entry_001.md)
 - [April 29, 2026](2026-04-29-struggles_of_uptime_and_downtime.md)
