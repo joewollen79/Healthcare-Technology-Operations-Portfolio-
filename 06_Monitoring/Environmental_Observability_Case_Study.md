@@ -27,7 +27,7 @@ Check sensor → Home Assistant entity → InfluxDB measurement/field → Flux q
 Sensor integration, time-series telemetry, data-quality checks, dashboard construction, state monitoring, fault isolation and technical documentation.
 
 ## Privacy and provenance
-Sanitized from internal September–November 2026 Training Center records. No household identifiers, medical information, occupancy schedules, internal addresses, live endpoints or credentials. No private screenshots have been copied to this public repository pending image-level review.
+Sanitized from internal September–November 2026 Training Center records. No household identifiers, medical information, occupancy schedules, internal addresses, live endpoints or credentials. The screenshots below are published evidence; their image-level privacy review remains pending.
 
 ## Visual verification — Grafana screenshots
 
